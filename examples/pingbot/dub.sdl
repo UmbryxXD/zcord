@@ -1,0 +1,6 @@
+name "pingbot"
+description "Example bot for zcord: slash commands, buttons, modals, prefix commands."
+authors "UmbryxXD" "Zenvyx Development"
+license "MIT"
+targetType "executable"
+dependency "zcord" path="../.."
