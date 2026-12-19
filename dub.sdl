@@ -1,0 +1,23 @@
+name "zcord"
+description "A lean, dependency-free Discord library for D: REST, gateway, slash commands and components."
+authors "UmbryxXD" "Zenvyx Development"
+copyright "Copyright (c) 2026, UmbryxXD ~ Zenvyx Development"
+license "MIT"
+targetType "library"
+sourcePaths "source"
+importPaths "source"
+
+# zcord has no DUB dependencies.
+#  * REST uses Phobos' std.net.curl, which loads libcurl at run time.
+#  * wss:// uses the system OpenSSL (1.1 or 3.x), also loaded at run time.
+# So no -dev packages are needed to build, only the shared libraries to run.
+
+configuration "library" {
+    targetType "library"
+}
+
+# `dub test` runs the unit tests (no network needed).
+configuration "unittest" {
+    targetType "autodetect"
+    sourcePaths "source"
+}
